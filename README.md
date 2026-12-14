@@ -1,48 +1,35 @@
-# 🤖 AI Image Creator — Easy CV BD | AI ছবি তৈরি অনলাইন
+# AI Design to Image — AI কোড থেকে HD ছবি | Easy CV BD
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+ChatGPT, Claude বা Gemini থেকে পাওয়া **HTML/CSS ডিজাইন কোড** পেস্ট করলেই Easy CV BD-এর এই টুলে সেটি সঙ্গে সঙ্গে ছবি আকারে render হয়। Preview-তে লেখায় ক্লিক করে সরাসরি বদলে, পছন্দের সাইজ বেছে **PNG, JPG বা WEBP** ফরম্যাটে HD ছবি download করা যায়।
 
-**Create AI images online** with the Easy CV BD AI image creator — for poster, social media and creative work in Bangladesh.
+👉 **[AI কোড থেকে ছবি তৈরি করুন](https://easycvbd.com/tools/image_creator.php)**
 
-**Easy CV BD AI ইমেজ ক্রিয়েটর দিয়ে অনলাইনে AI ছবি তৈরি করুন** — বাংলাদেশে পোস্টার, সোশ্যাল মিডিয়া ও সৃজনশীল কাজের জন্য।
+## টুলটিতে যা আছে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **যেকোনো AI কোড পেস্ট** — পুরো HTML পেজ, fragment বা inline style, সবই চলে; `<style>` অংশ নিজে থেকেই শনাক্ত হয়
+- **Instant render** — কোড বসালেই ডিজাইন preview-তে দেখা যায়
+- **Click করে লেখা বদলানো** — কোড না ঘেঁটেই শিরোনাম বা লেখা সম্পাদনা করা যায়
+- **প্ল্যাটফর্ম অনুযায়ী সাইজ** — Instagram 1080×1080, Facebook OG 1200×630, YouTube 1280×720, IG Story 1080×1920, Twitter/X 1200×675, Pinterest 1000×1500; নিজের width-height-ও দেওয়া যায়
+- **HD export** — 1× Normal, 2× HD ও 3× Ultra quality
 
-## 🔗 Links / লিংক
+## কী কী বানানো যায়
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/image_creator.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+Blog cover, YouTube thumbnail, Instagram post ও story, Facebook preview ছবি, quote card, product announcement — AI দিয়ে ডিজাইন বানিয়ে ছবি হিসেবে নামানোর সব কাজেই উপযোগী।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## কীভাবে ব্যবহার করবেন
 
-| English | বাংলা |
-|---|---|
-| AI image generation | AI ছবি তৈরি |
-| Poster & social-media creative | পোস্টার ও সোশ্যাল মিডিয়া ক্রিয়েটিভ |
-| Download-ready image | ডাউনলোড-রেডি ছবি |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+1. AI থেকে পাওয়া HTML/CSS কোড পেস্ট করে **Render Design** চাপুন।
+2. Preview-তে লেখা বদলে সাইজ ঠিক করুন।
+3. Format ও quality বেছে **Download Image** করুন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. ✍️ Describe the image you want. / কাঙ্ক্ষিত ছবির বর্ণনা দিন।
-3. 🤖 Generate and download. / তৈরি করে ডাউনলোড করুন।
+**কোড জানা না থাকলে?**
+AI-কে ডিজাইনের বর্ণনা দিলে কোড পাওয়া যায়; এখানে শুধু পেস্ট করলেই হবে। Example বাটনেও নমুনা দেখা যায়।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**ছবির সঙ্গে CV-ও লাগবে?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে একই জায়গা থেকে CV তৈরি করুন।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`ai image creator` · `ai image generator bangladesh` · `AI ছবি তৈরি` · `এআই ইমেজ জেনারেটর` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Start in the browser. / ব্রাউজারেই শুরু করুন। |
-| Poster use? | পোস্টারে ব্যবহার হবে কি? | ✅ Yes, download and design. / হ্যাঁ, ডাউনলোড করে ডিজাইন করুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — AI tools, CV ও career সেবা: [easycvbd.com](https://easycvbd.com/)*
